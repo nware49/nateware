@@ -5,14 +5,14 @@
 **My corner of the internet: a markdown file, open in a text editor, on 45 operating systems.**
 
 [![Live site](https://img.shields.io/badge/live-nware49.github.io%2Fnateware-0969da?style=flat-square)](https://nware49.github.io/nateware/)
-[![Skins](https://img.shields.io/badge/skins-45-ff8c00?style=flat-square)](#-the-skins)
-[![No build step](https://img.shields.io/badge/build%20step-none-2ea043?style=flat-square)](#-how-it-works)
+[![Skins](https://img.shields.io/badge/skins-45-ff8c00?style=flat-square)](#the-skins)
+[![No build step](https://img.shields.io/badge/build%20step-none-2ea043?style=flat-square)](#how-it-works)
 [![GitHub stars](https://img.shields.io/github/stars/nware49/nateware?style=flat-square)](https://github.com/nware49/nateware/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/nware49/nateware?style=flat-square)](https://github.com/nware49/nateware/commits)
 
 <img src="docs/media/tour.gif" alt="The site cycling through Windows 8, 95, XP, 7, 11, System 1, Mac OS 9, Tiger, Big Sur and Tahoe skins, with their skin pickers open" width="900" />
 
-**[Open the site](https://nware49.github.io/nateware/)** · [Browse the skins](#-the-skins) · [How it works](#-how-it-works) · [Add a skin](#-add-a-skin)
+**[Open the site](https://nware49.github.io/nateware/)** · [Browse the skins](#the-skins) · [How it works](#how-it-works) · [Add a skin](#add-a-skin)
 
 </div>
 
@@ -30,7 +30,7 @@ Windows 95, a 1984 Macintosh, Aqua-era Mac OS X, or macOS Tahoe's liquid glass, 
 It's one HTML file, one stylesheet and one script. There are no images, frameworks or
 build step. Every title bar, Start button, dock and wallpaper is drawn with CSS.
 
-## ✨ Features
+## Features
 
 - **45 skins.** Every major version of Windows (1.0 → 11) and Mac OS (System 1 → macOS 26).
 - **A skin picker that matches the OS.** Windows 8 gets a full-screen Start screen with live tiles.
@@ -51,7 +51,7 @@ build step. Every title bar, Start button, dock and wallpaper is drawn with CSS.
 <img src="docs/media/phones.jpg" alt="The site on a phone as Windows 95, the Windows 8 Start screen, and macOS Big Sur" width="760" />
 </div>
 
-## 🖥 The skins
+## The skins
 
 <div align="center">
 <img src="docs/media/all-skins.jpg" alt="A grid of all 45 skins" width="900" />
@@ -119,7 +119,7 @@ Each link opens the live site in that skin.
 </td></tr>
 </table>
 
-## 🔧 How it works
+## How it works
 
 ```
 index.html   the page itself: the markdown-styled content plus the desktop markup
@@ -139,7 +139,7 @@ skins.js     the skin list, the picker, window controls, clocks and line numbers
   desktop, the picker thumbnails and the little monitor icon.
 - **Retro skins use the pixel font Pixelify Sans.** Browsers only download it when a skin uses it.
 
-## 🚀 Run it locally
+## Run it locally
 
 There's nothing to install. Clone it and open `index.html`, or serve the folder:
 
@@ -150,7 +150,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 It's a static site, so GitHub Pages serves it straight from the repo.
 
-## 🎨 Add a skin
+## Add a skin
 
 1. **Register it** in the `SKINS` list at the top of `skins.js`:
    ```js
@@ -166,13 +166,13 @@ It's a static site, so GitHub Pages serves it straight from the repo.
 
 The picker, search, thumbnails and `?skin=` link all pick it up automatically.
 
-## 📁 Also in here
+## Also in here
 
 - `supabase/` and `.github/workflows/supabase-keepalive.yml`: the backend from the site's old waitlist
   (a welcome-email function, plus a keepalive that stops the free-tier project from pausing). See
   [`supabase/README.md`](supabase/README.md).
 
-## ⭐ Star history
+## Star history
 
 <a href="https://www.star-history.com/#nware49/nateware&Date">
  <picture>
