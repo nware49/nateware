@@ -1509,7 +1509,9 @@ button.mb-item:hover, button.mb-item[aria-expanded="true"] { background: var(--m
 [data-wp="win2000"] { --wp: #3a6ea5; }
 [data-wp="winme"]   { --wp: radial-gradient(ellipse 90% 70% at 50% 45%, #5b8fd0, #2a5a9e 60%, #1a3f78); }
 [data-wp="winxp"] {
+  /* Bliss photo, with the CSS hills underneath while it loads */
   --wp:
+    url("assets/bliss.jpg") center 62% / cover no-repeat,
     radial-gradient(ellipse 22% 7% at 22% 24%, rgba(255,255,255,.9), transparent 70%),
     radial-gradient(ellipse 16% 5% at 72% 16%, rgba(255,255,255,.8), transparent 70%),
     radial-gradient(ellipse 30% 6% at 52% 36%, rgba(255,255,255,.5), transparent 70%),
