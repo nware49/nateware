@@ -23,12 +23,12 @@
 It's my personal site: who I am, what I'm building, what I've shipped. It's written as a
 markdown file with line numbers and a blinking cursor, and that file sits in a window on a desktop.
 
-You pick the desktop. It opens on **Windows 8**. Hit Start and the whole thing turns into
+You pick the desktop. It opens on **Windows XP**, Bliss wallpaper and all. Hit Start and the whole thing turns into
 Windows 95, a 1984 Macintosh, Aqua-era Mac OS X, or macOS Tahoe's liquid glass, along with
 **41 others**.
 
-It's one HTML file, one stylesheet and one script. There are no images, frameworks or
-build step. Every title bar, Start button, dock and wallpaper is drawn with CSS.
+It's one HTML file, one stylesheet and one script, with no frameworks or build step. Every title bar,
+Start button and dock is drawn with CSS, and so is every wallpaper except XP's Bliss photo.
 
 ## Features
 
@@ -125,6 +125,7 @@ Each link opens the live site in that skin.
 index.html   the page itself: the markdown-styled content plus the desktop markup
 skins.css    the shell and every OS family, picker style and wallpaper
 skins.js     the skin list, the picker, window controls, clocks and line numbers
+assets/      bliss.jpg, the Windows XP wallpaper
 ```
 
 - **Families, not 45 stylesheets.** Skins that share a look share a *family*: `w-9x` covers
@@ -134,8 +135,9 @@ skins.js     the skin list, the picker, window controls, clocks and line numbers
   `data-os` win or mac, and `data-theme` light or dark. CSS does everything else.
 - **No flash of the wrong OS.** `skins.js` loads in `<head>` and sets those attributes before the
   first paint. Everything that needs the page body waits for `DOMContentLoaded`.
-- **Wallpapers are pure CSS.** The XP hills, the Leopard nebula and the Yosemite peaks are stacked
-  `radial-`, `linear-` and `conic-gradient`s. Each one is defined once as `--wp` and reused for the
+- **Wallpapers are (almost) pure CSS.** The Leopard nebula and the Yosemite peaks are stacked
+  `radial-`, `linear-` and `conic-gradient`s. XP is the exception: it uses the real Bliss photo
+  (`assets/bliss.jpg`), with CSS hills underneath while it loads. Each one is defined once as `--wp` and reused for the
   desktop, the picker thumbnails and the little monitor icon.
 - **Retro skins use the pixel font Pixelify Sans.** Browsers only download it when a skin uses it.
 
@@ -188,6 +190,6 @@ The picker, search, thumbnails and `?skin=` link all pick it up automatically.
 
 Built by **Nate** · [@nateware.md](https://www.instagram.com/nateware.md) · [GitHub](https://github.com/nware49) · [LinkedIn](https://www.linkedin.com/in/nware49/)
 
-<sub>Windows and Mac OS are trademarks of Microsoft and Apple. This is a fan tribute drawn entirely in CSS and isn't affiliated with either company.</sub>
+<sub>Windows and Mac OS are trademarks of Microsoft and Apple. This is a fan tribute and isn't affiliated with either company.</sub>
 
 </div>

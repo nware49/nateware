@@ -2,7 +2,7 @@
    Loaded synchronously in <head> so the right skin is applied before first paint;
    everything that touches the page body waits for DOMContentLoaded. */
 (() => {
-  const DEFAULT_SKIN = 'win8';
+  const DEFAULT_SKIN = 'winxp';
 
   // f = family (shared chrome), dark = skin has a dark mode
   const SKINS = [
